@@ -1,0 +1,23 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "snow-benches"
+description = "Criterion benchmarks for snow"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[features]
+ring-accelerated = ["snow/ring-accelerated"]
+
+[dependencies]
+snow = { path = ".." }
+
+[dev-dependencies]
+criterion = "0.8"
+
+[[bench]]
+name = "benches"
+harness = false
+
+[lints]
+workspace = true
